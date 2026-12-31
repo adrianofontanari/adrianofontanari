@@ -6,7 +6,7 @@
 
 I build products that protect people.
 
-Now embarked on a new journey in digital health back again!
+Now back in digital health, embarking on a new journey!
 
 Recently worked at [Qomodo](https://www.qomodo.me/), a payment provider (BNPL, POS) for everyday unexpected expenses (e.g. dentist), leading the tech risk team roadmap, working with heads of credit risk, merchant underwriting and AML/compliance.
 
